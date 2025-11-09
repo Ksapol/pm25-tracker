@@ -1,0 +1,20 @@
+/* ต้องอยู่บนสุดเสมอ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* โทนสว่างแบบเดียวกับตัวอย่าง */
+:root {
+  color: #0f172a;            /* slate-900 */
+  background-color: #f8fafc; /* slate-50 */
+  font-family: "Prompt", system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color:#0f172a;            /* slate-900 */
+  background:#f8fafc;       /* slate-50 */
+}
+
+/* ปรับสีเส้นขอบให้ละมุน */
+@layer base {
+  :root { --tw-ring-color: rgba(0,0,0,0.06); }
+}
